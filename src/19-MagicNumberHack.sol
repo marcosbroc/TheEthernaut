@@ -1,6 +1,8 @@
 // SPDX-License-Identifier: MIT
 pragma solidity ^0.8.0;
 
+contract MagicNumberHack {}
+
 /**
  *
  * CREATION BYTECODE -> CODECOPY(0, 10, 8); RETURN(0, 8);

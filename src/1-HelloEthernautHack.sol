@@ -1,6 +1,8 @@
 // SPDX-License-Identifier: MIT
 pragma solidity ^0.8.0;
 
+contract HelloEthernautHack {}
+
 /**
  * Zaragoza, Spain - 29/09/2026
  * Refreshing my knowledge of Solidity and smart contracts

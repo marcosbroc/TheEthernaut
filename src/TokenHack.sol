@@ -24,7 +24,7 @@ contract Token {
 contract HackToken {
     address owner;
 
-    constructor() public {
+    constructor() {
         owner = msg.sender;
     }
 
